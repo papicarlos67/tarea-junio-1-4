@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body {
+    background-color: #f1f5f9;
+}
+.cabecera-blog {
+    background-color: #0f172a;
+    color: #38bdf8;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}  
+.pie-pagina {
+    background-color: #1e293b;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+} 
+.contenedor-principal {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.seccion-articulos {
+    width: 70%;
+}
+
+.barra-lateral {
+    width: 25%;
+}
+.post {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.post h2 {
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.autor {
+    font-weight: bold;
+    color: #64748b;
+}
+
+.post p {
+    margin-top: 15px;
+    color: #334155;
+    line-height: 1.6;
+}
+
+.barra-lateral {
+    background-color: #fafafa;
+    border-left: 4px solid #3498db;
+    padding: 20px;
+    border-radius: 0 8px 8px 0;
+    height: fit-content;
+}
+
+.barra-lateral h3 {
+    color: #0f172a;
+    margin-bottom: 15px;
+}
+
+.barra-lateral ul {
+    list-style-position: inside;
+}
+
+.barra-lateral li {
+    margin-bottom: 10px;
+}
+
+.barra-lateral a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.barra-lateral a:hover {
+    text-decoration: underline;
+}
